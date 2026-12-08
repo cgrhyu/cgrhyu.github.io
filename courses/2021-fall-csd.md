@@ -62,4 +62,4 @@ In this course the students will learn the fundamentals of C++ language and prac
 [Midterm], [Final]
 
 [Midterm]: https://gitcgr.hanyang.ac.kr/courses/2021-fall-csd/exams/midterm-csd-2021.pdf
-[Final]: https://gitcgr.hanyang.ac.kr/courses/2021-fall-csd/exams/final-csd-2021.p df
+[Final]: https://gitcgr.hanyang.ac.kr/courses/2021-fall-csd/exams/final-csd-2021.pdf
