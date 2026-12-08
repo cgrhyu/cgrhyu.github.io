@@ -60,4 +60,4 @@ In this course the students will learn the fundamentals of C++ language and prac
 
 [Final]
 
-[Final]: https://gitcgr.hanyang.ac.kr/courses/2020-fall-csd/exams/final-csd-2020 .pdf
+[Final]: https://gitcgr.hanyang.ac.kr/courses/2020-fall-csd/exams/final-csd-2020.pdf
