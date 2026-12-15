@@ -50,7 +50,7 @@ show_tile: false
 </div>
 
 <div class="link-buttons">
-  <a href="https://arxiv.org/abs/XXXX.XXXXX" rel="noopener noreferrer" target="_blank" class="button icon">
+  <a href="https://arxiv.org/abs/2612.20170" rel="noopener noreferrer" target="_blank" class="button icon">
     <span class="ai ai-arxiv"></span>
     <span>arXiv</span>
   </a>
@@ -105,14 +105,14 @@ We aim to enable a quadrupedal robot to perform skateboarding tricks such as man
 (a) References are obtained from AI-generated videos, with estimated dog and board poses. (b) The reference advances by the product of a pose gate and our interaction gate, which checks each foot's contact target and the board state. (c) The interaction gate is computed from privileged simulation information during initial training, and estimated from proprioception by GateNet as a continuous gate during fine-tuning and on the real robot.
 
 ## Paper
-arXiv: [page](https://arxiv.org/abs/XXXX.XXXXX), [paper](https://arxiv.org/pdf/XXXX.XXXXX)
+arXiv: [page](https://arxiv.org/abs/2612.20170), [paper](https://arxiv.org/pdf/2612.20170)
 
 ## BibTeX
 ```
 @article{byeon2026trickdog,
   title   = {TrickDog: Learning Quadrupedal Skateboarding Tricks via Interaction-Gated Reference Progress},
   author  = {Byeon, Kyungeon and Huhr, Jinhwan and Lee, Yoonsang},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
+  journal = {arXiv preprint arXiv:2612.20170},
   year    = {2026}
 }
 ```

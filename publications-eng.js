@@ -13,7 +13,7 @@ var publications_eng = [
 		'links':
 			[
 				{'Publisher': ''},
-				{'arXiv': ''},
+				{'arXiv': 'https://arxiv.org/abs/2612.20170'},
 				{'Video': 'https://youtu.be/kCRKZRsoPCA'},
 			],
 	},
