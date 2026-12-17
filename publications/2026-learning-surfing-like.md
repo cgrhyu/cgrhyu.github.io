@@ -29,6 +29,11 @@ show_tile: false
     <span>Publisher</span>
   </a>
 
+  <a href="https://arxiv.org/abs/2612.20106" rel="noopener noreferrer" target="_blank" class="button icon">
+    <span class="ai ai-arxiv"></span>
+    <span>arXiv</span>
+  </a>
+
   <a href="https://gitcgr.hanyang.ac.kr/publications/2026-learning-surfing-like/learning-surfing-like-poster.pdf" rel="noopener noreferrer" target="_blank" class="button icon">
     <span class="fa fa-image"></span>
     <span>Poster</span>
@@ -62,5 +67,6 @@ combining terms for board stability, foot contact/slipping, foot placement, head
 
 ## Paper & Poster
 Publisher: [page](https://dl.acm.org/doi/abs/10.1145/3799825.3818707), [paper](https://dl.acm.org/doi/pdf/10.1145/3799825.3818707) \
+arXiv: [page](https://arxiv.org/abs/2612.20106), [paper](https://arxiv.org/pdf/2612.20106) \
 Preprint: [paper](https://gitcgr.hanyang.ac.kr/publications/2026-learning-surfing-like/learning-surfing-like-preprint.pdf) \
 [Poster](https://gitcgr.hanyang.ac.kr/publications/2026-learning-surfing-like/learning-surfing-like-poster.pdf)
