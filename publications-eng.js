@@ -49,7 +49,7 @@ var publications_eng = [
 		'links':
 			[
 				{'Publisher': 'https://doi.org/10.1145/3799825.3818707'},
-				{'arXiv': ''},
+				{'arXiv': 'https://arxiv.org/abs/2612.20106'},
 				{'Video': 'https://youtu.be/Vf1hafwHSmM'},
 			],
 	},
