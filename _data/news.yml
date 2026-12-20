@@ -1,0 +1,93 @@
+# Lab news. Newest first.
+#   date:      shown as [date]
+#   text:      HTML allowed
+#   home:      true -> also shown on the home page
+#   home_text: optional shorter text for the home page (default: text)
+#   news:      false -> hide from the news page (default: shown)
+
+- date: '2026.12'
+  text: 'Preprint released on arXiv (<a href="publications/2027-trickdog.html" rel="noopener noreferrer" target="_blank">TrickDog: Learning Quadrupedal Skateboarding Tricks</a>)'
+  home: true
+- date: '2026.09'
+  text: 'Invited talk at Sungkyunkwan University: "From Physics-Based Control to Controllable, Adaptive, and Expressive Character Animation" (see <a href="people/yoonsang-lee.html#talks" rel="noopener noreferrer" target="_blank">Talks</a>)'
+- date: '2026.06'
+  text: 'Paper accepted to ECCV 2026 (<a href="https://eccv.ecva.net/virtual/2026/poster/4490" rel="noopener noreferrer" target="_blank">CMDer</a>)'
+- date: '2026.04'
+  text: 'Poster accepted to SIGGRAPH 2026 (<a href="publications/2026-learning-surfing-like.html" rel="noopener noreferrer" target="_blank">Learning Surfing-like</a>)'
+  home: true
+- date: '2026.04'
+  text: 'Paper accepted to IEEE TVCG (<a href="publications/2026-nmp.html" rel="noopener noreferrer" target="_blank">NMP</a>)'
+  home: true
+- date: '2026.04'
+  text: 'Invited talk at the 2026 Asia Graphics Workshop on Intelligent Graphics: "From Physics-Based Control to Controllable, Adaptive, and Expressive Character Animation" (see <a href="people/yoonsang-lee.html#talks" rel="noopener noreferrer" target="_blank">Talks</a>)'
+- date: '2026.01'
+  text: '<a href="publications/2025-freemusco.html" rel="noopener noreferrer" target="_blank">FreeMusco</a> was featured in Hanyang University News (<a href="https://www.newshyu.com/news/articleView.html?idxno=1022475" rel="noopener noreferrer" target="_blank">EN</a>/<a href="https://www.newshyu.com/news/articleView.html?idxno=1022374" rel="noopener noreferrer" target="_blank">KR</a>) and further covered by multiple external media outlets'
+  home: true
+- date: '2026'
+  text: 'Prof. Lee served on the Technical Papers Committee, SIGGRAPH Asia 2026'
+- date: '2026'
+  text: 'Prof. Lee served as Organizing Committee Co-chair, KCGS 2026 Annual Conference'
+- date: '2026'
+  text: 'Prof. Lee served on the Program Committee, Computational Visual Media (CVM 2026)'
+
+- date: '2025.12'
+  text: 'Invited talk at the 20th Anniversary Symposium of the Research Institute of Art and Technology, Hanyang University: "Technology and Art: Where Different Creative Practices Meet" (see <a href="people/yoonsang-lee.html#talks" rel="noopener noreferrer" target="_blank">Talks</a>)'
+- date: '2025.11'
+  text: 'Invited talk at ETRI: "Human Simulation Research: Toward Physically and Biomechanically Grounded Motion"'
+- date: '2025.10'
+  text: '<a href="publications/2025-physicsfc.html" rel="noopener noreferrer" target="_blank">PhysicsFC</a> was featured in Hanyang University News (<a href="https://www.newshyu.com/news/articleView.html?idxno=1021049" rel="noopener noreferrer" target="_blank">EN</a>/<a href="https://www.newshyu.com/news/articleView.html?idxno=1020875" rel="noopener noreferrer" target="_blank">KR</a>) and further covered by multiple external media outlets'
+  home: true
+- date: '2025.08'
+  text: 'Paper accepted to SIGGRAPH Asia 2025 (<a href="publications/2025-freemusco.html" rel="noopener noreferrer" target="_blank">FreeMusco</a>)'
+  home: true
+- date: '2025.08'
+  text: 'Paper accepted to Pacific Graphics 2025 (<a href="publications/2025-b2f.html" rel="noopener noreferrer" target="_blank">B2F</a>)'
+- date: '2025.08'
+  text: '<a href="publications/2025-physicsfc.html" rel="noopener noreferrer" target="_blank">PhysicsFC</a> was featured in the Emerging Technologies program at SIGGRAPH 2025, where our team presented live demonstrations to conference attendees'
+- date: '2025.08'
+  text: 'Our M.S. student Minsu Kim received the Outstanding Master’s Thesis Award for Spring 2025 from the Department of Artificial Intelligence, Hanyang University - Congratulations!'
+- date: '2025.07'
+  text: 'Our M.S. student Minsu Kim received the Honorable Mention for the Master’s Thesis Award and the Excellent Paper Award at the KCGS 2025 Annual Conference - Congratulations!'
+- date: '2025.07'
+  text: 'Paper accepted to ISMAR 2025 (<a href="publications/2025-touchwalker.html" rel="noopener noreferrer" target="_blank">TouchWalker</a>)'
+- date: '2025.04'
+  text: 'Paper accepted to SIGGRAPH 2025 (<a href="publications/2025-physicsfc.html" rel="noopener noreferrer" target="_blank">PhysicsFC</a>)'
+- date: '2025'
+  text: 'Prof. Lee served as an organizer for the "DeepHumanXR: 1st Workshop on Deep Human Factors Research for eXtended Reality" at IEEE ISMAR 2025'
+- date: '2025'
+  text: 'Prof. Lee served on the Technical Communications & Posters Committee, SIGGRAPH Asia 2025'
+- date: '2025'
+  text: 'Prof. Lee served as Organizing Committee Co-chair, KCGS 2025 Annual Conference'
+- date: '2025'
+  text: 'Prof. Lee served on the Program Committee, Pacific Graphics 2025'
+- date: '2025'
+  text: 'Prof. Lee served on the Program Committee, CAD/Graphics 2025'
+
+- date: '2024.07'
+  text: 'Our M.S. student Eunho Jung received the Excellent Paper Award at the KCGS 2024 Annual Conference - Congratulations!'
+- date: '2024.03'
+  text: 'Paper accepted to Eurographics 2024 Short Papers (<a href="publications/2024-matching-drl.html" rel="noopener noreferrer" target="_blank">Utilizing Motion Matching</a>)'
+- date: '2024.01'
+  text: 'Invited talk at the Hanyang AI Convergence Research Forum: "Learning How to Move"'
+- date: '2024'
+  text: 'Prof. Lee served on the Program Committee, Pacific Graphics 2024'
+- date: '2024'
+  text: 'Prof. Lee served on the Program Committee, Computational Visual Media (CVM 2024)'
+
+- date: '2023.08'
+  text: 'Paper accepted to SIGGRAPH Asia 2023 (<a href="http://calab.hanyang.ac.kr/papers/adaptiveSRB.html" rel="noopener noreferrer" target="_blank">Adaptive Tracking</a>)'
+- date: '2023.07'
+  text: 'Our Ph.D. student Jiwon Yi received the Excellent Paper Award at the KCGS 2023 Annual Conference - Congratulations!'
+- date: '2023.06'
+  text: 'Poster accepted to SIGGRAPH 2023 (<a href="publications/2023-learning-human-like.html" rel="noopener noreferrer" target="_blank">Learning Human-like Locomotion</a>)'
+- date: '2023'
+  text: 'Prof. Lee served on the Emerging Technology Committee, SIGGRAPH Asia 2023'
+- date: '2023'
+  text: 'Prof. Lee served on the Program Committee, Computer Animation and Social Agents (CASA 2023)'
+
+- date: '2022.07'
+  text: 'Tutorial at the KCGS 2022 Summer School: "Character Animation Basics" (see <a href="people/yoonsang-lee.html#talks" rel="noopener noreferrer" target="_blank">Talks</a>)'
+- date: '2022'
+  text: 'Prof. Lee served on the Organizing Committee (Technical Paper Interactive Discussion Coordinator), SIGGRAPH Asia 2022'
+- date: '2022'
+  text: 'Prof. Lee served on the Emerging Technology Committee, SIGGRAPH Asia 2022'
